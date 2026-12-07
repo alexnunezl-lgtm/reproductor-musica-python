@@ -12,4 +12,4 @@ Aplicación de escritorio desarrollada con Python, tkinter y pygame.mixer para e
 1. Instala pygame si no lo tienes:  
    `pip install pygame`
 2. Ejecuta el archivo:  
-   `python reproductor.py`
+   `python main.py`
